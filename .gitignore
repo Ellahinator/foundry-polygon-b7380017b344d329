@@ -1,0 +1,10 @@
+# Foundry build output
+cache/
+out/
+
+# Optional local environment files
+.env
+.env.*
+
+# macOS
+.DS_Store
